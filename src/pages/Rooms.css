@@ -1,0 +1,13 @@
+.rooms-header {
+  margin-bottom: 18px;
+}
+
+.rooms-grid {
+  margin-top: 8px;
+}
+
+@media (max-width: 960px) {
+  .rooms-grid {
+    margin-bottom: 8px;
+  }
+}
