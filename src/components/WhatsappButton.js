@@ -2,7 +2,7 @@ import React from "react";
 import "./WhatsappButton.css";
 
 const WhatsappButton = () => {
-  const whatsappNumber = "919444001122"; // Replace with actual number
+  const whatsappNumber = "6369938537"; // Replace with actual number
   const message = encodeURIComponent(
     "Hello DRIZZLE Hotels, I would like to enquire about room availability."
   );

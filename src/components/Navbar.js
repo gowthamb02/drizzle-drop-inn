@@ -13,7 +13,7 @@ const Navbar = () => {
     <header className="navbar-root">
       <div className="navbar-inner">
         <div className="navbar-brand">
-          <span className="navbar-logo">DRIZZLE</span>
+          <span className="navbar-logo">DRIZZLE DROP INN </span>
           <span className="navbar-tagline">Two destinations. One signature comfort.</span>
         </div>
         <div className="navbar-right">

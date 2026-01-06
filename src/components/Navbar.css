@@ -5,6 +5,7 @@
   background-color: #ffffffcc;
   backdrop-filter: blur(16px);
   border-bottom: 1px solid rgba(148, 163, 184, 0.3);
+  /* margin-top: 24px; */
 }
 
 .navbar-inner {
@@ -39,7 +40,7 @@
 .navbar-right {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 95px;
 }
 
 .navbar-links {

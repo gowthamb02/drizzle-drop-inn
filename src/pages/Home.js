@@ -8,7 +8,7 @@ const Home = () => {
   const navigate = useNavigate();
 
   return (
-    <main>
+    <main className="home-root">
       <section className="hero">
         <div className="hero-auras">
           <span className="hero-blob hero-blob-1" />
@@ -65,7 +65,7 @@ const Home = () => {
           </div>
         </div>
       </section>
-
+      <div className="gap">
       <section className="page-container home-about">
         <div className="home-about-text">
           <h2 className="section-heading">About DRIZZLE</h2>
@@ -98,6 +98,7 @@ const Home = () => {
       </section>
 
       <section className="page-container home-amenities">
+        <div className="home-about-gap">
         <div className="home-amenities-header">
           <h2 className="section-heading">Why guests choose DRIZZLE</h2>
           <p className="section-subtitle">
@@ -136,8 +137,9 @@ const Home = () => {
             description="Low‑touch, responsive teams that respect your time and privacy while staying attentive."
             icon="🤝"
           />
-        </div>
+        </div> </div>
       </section>
+      </div>
     </main>
   );
 };

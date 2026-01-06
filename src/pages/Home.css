@@ -1,41 +1,35 @@
+.home-root {
+  min-height: 100vh;
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.home-root::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=1600");
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.06);
+  z-index: -1;
+  filter: brightness(0.7) saturate(1.05);
+  animation: heroBgDrift 40s ease-in-out infinite alternate;
+}
+
 .hero {
   max-width: 1180px;
-  margin: 18px auto 0;
-  padding: 12px 24px 18px;
+  margin: 40px auto 32px;
+  padding: 16px 24px 20px;
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: 24px;
   position: relative;
   overflow: hidden;
   border-radius: 32px;
-  background: radial-gradient(circle at 0 0, #eef2ff 0, #f9fafb 40%, #e5f3ff 100%);
-  box-shadow: 0 26px 60px rgba(15, 23, 42, 0.16);
-}
-
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: -10%;
-  background-image: url("https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1600");
-  background-size: cover;
-  background-position: center;
-  opacity: 0.32;
-  transform: scale(1.05);
-  animation: heroBgDrift 26s ease-in-out infinite alternate;
-  z-index: 0;
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.62) 0%,
-    rgba(255, 255, 255, 0.48) 55%,
-    rgba(236, 245, 255, 0.56) 100%
-  );
-  z-index: 0;
+  background: rgba(248, 250, 252, 0.94);
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(16px);
 }
 
 .hero-auras {
@@ -81,7 +75,7 @@
   font-size: 0.78rem;
   text-transform: uppercase;
   letter-spacing: 0.18em;
-  color: #6b7280;
+  color: #475569;
 }
 
 .hero-left h1 {
@@ -89,17 +83,17 @@
   font-size: 2.2rem;
   line-height: 1.2;
   letter-spacing: 0.01em;
-  color: #111827;
+  color: #0f172a;
 }
 
 .hero-highlight {
-  color: var(--primary-blue);
+  color: #0369a1;
 }
 
 .hero-left p {
   margin: 0 0 18px;
   font-size: 0.98rem;
-  color: #4b5563;
+  color: #1f2937;
   max-width: 520px;
   line-height: 1.7;
 }
@@ -113,7 +107,7 @@
 .hero-badge {
   padding: 10px 13px;
   border-radius: 999px;
-  background: rgba(239, 246, 255, 0.9);
+  background: rgba(239, 246, 255, 0.96);
   border: 1px solid rgba(191, 219, 254, 0.9);
   display: flex;
   flex-direction: column;
@@ -236,6 +230,17 @@
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
   gap: 32px;
   align-items: center;
+  margin: 64px auto;
+  /* margin-bottom: 64px; */
+  padding: 24px 26px 26px;
+  border-radius: 28px;
+  background: rgba(15, 23, 42, 0.82);
+  box-shadow: 0 26px 60px rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(16px);
+}
+
+.home-about-gap{
+    margin-bottom: 20px;
 }
 
 .home-about-text {
@@ -244,7 +249,7 @@
 
 .home-about-lead {
   font-size: 0.98rem;
-  color: #4b5563;
+  color: #e5e7eb;
   line-height: 1.7;
   margin-top: 8px;
   margin-bottom: 12px;
@@ -252,7 +257,7 @@
 
 .home-about-body {
   font-size: 0.92rem;
-  color: var(--text-muted);
+  color: #cbd5f5;
   line-height: 1.8;
   margin: 0;
 }
@@ -266,7 +271,7 @@
 .home-about-stats div {
   padding: 13px 16px;
   border-radius: 18px;
-  background: linear-gradient(120deg, #eff6ff, #f9fafb);
+  background: linear-gradient(120deg, rgba(30, 64, 175, 0.9), rgba(59, 130, 246, 0.9));
   border: 1px solid rgba(191, 219, 254, 0.9);
 }
 
@@ -274,18 +279,31 @@
   display: block;
   font-size: 1.3rem;
   font-weight: 600;
-  color: #1d4ed8;
+  /* color: #1d4ed8; */
+}
+.gap{
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
 }
 
 .home-stat-label {
   display: block;
   font-size: 0.86rem;
-  color: #4b5563;
+  color: #e5e7eb;
 }
 
 .home-amenities {
-  margin-top: 16px;
+  margin: 40px auto 16px;
+  /* margin: 72px auto 16px; */
+  padding: 24px 26px 26px;
+  border-radius: 28px;
+  background: rgba(15, 23, 42, 0.78);
+  box-shadow: 0 26px 60px rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(16px);
 }
+
+
 
 .home-amenities-header {
   margin-bottom: 16px;
@@ -305,13 +323,13 @@
 
 @keyframes heroBgDrift {
   0% {
-    transform: scale(1.05) translate3d(0, 0, 0);
+    transform: scale(1.04) translate3d(0, 0, 0);
   }
   50% {
-    transform: scale(1.08) translate3d(-10px, -8px, 0);
+    transform: scale(1.08) translate3d(-12px, -10px, 0);
   }
   100% {
-    transform: scale(1.1) translate3d(10px, 10px, 0);
+    transform: scale(1.06) translate3d(10px, 10px, 0);
   }
 }
 
